@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Penjualan Kedai Kopi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>Penjualan Kedai Kopi</h1>
+    <p>Transaksi Maret 2024 – Maret 2025: pendapatan per bulan, per menu, dan per waktu.</p>
+  </header>
+
+  <main>
+    <section class="filter">
+      <label for="kopi">Menu</label>
+      <select id="kopi"></select>
+    </section>
+
+    <section class="stats" aria-live="polite">
+      <article><span>Total pendapatan</span><strong id="stat-total">-</strong></article>
+      <article><span>Jumlah transaksi</span><strong id="stat-count">-</strong></article>
+      <article><span>Rata-rata per transaksi</span><strong id="stat-avg">-</strong></article>
+      <article><span>Bulan terbaik</span><strong id="stat-best">-</strong></article>
+    </section>
+
+    <section class="grid">
+      <div class="card wide">
+        <h2 id="line-title">Pendapatan per bulan</h2>
+        <div class="chart"><canvas id="lineChart"></canvas></div>
+      </div>
+      <div class="card">
+        <h2>Pendapatan per menu</h2>
+        <div class="chart"><canvas id="barChart"></canvas></div>
+      </div>
+      <div class="card">
+        <h2 id="pie-title">Porsi transaksi per waktu</h2>
+        <div class="chart"><canvas id="pieChart"></canvas></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Sumber data: Coffee Store Sales (Kaggle, CC0).</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
