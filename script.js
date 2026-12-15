@@ -16,6 +16,7 @@ const palet = ["#2b2320","#2a7f78","#d9982b","#8a5a3c","#6fa8a2","#b9a58f","#c05
 
 Chart.defaults.font.family = '"Source Sans 3", system-ui, sans-serif';
 Chart.defaults.color = "#6a625d";
+Chart.defaults.animation = false;
 
 const select = document.getElementById("kopi");
 select.add(new Option("Semua menu", "ALL"));
