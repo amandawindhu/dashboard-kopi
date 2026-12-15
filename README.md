@@ -37,5 +37,5 @@ Buka `index.html` di browser (butuh internet untuk memuat Chart.js dan font).
 ## Deployment
 Di-deploy ke Vercel sebagai static site dari repository GitHub ini.
 
-- Repository: _isi link GitHub_
-- Dashboard: _isi link Vercel_
+- Repository: https://github.com/amandawindhu/dashboard-kopi
+- Dashboard: https://dashboard-kopi.vercel.app/
