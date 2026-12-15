@@ -32,7 +32,7 @@ data/coffee_sales.csv
 ```
 
 ## Menjalankan lokal
-Buka `index.html` di browser (butuh internet untuk memuat Chart.js dan font).
+Buka `index.html` di browser.
 
 ## Deployment
 Di-deploy ke Vercel sebagai static site dari repository GitHub ini.
