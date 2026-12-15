@@ -12,26 +12,26 @@ main{max-width:1100px;margin:-1.25rem auto 0;padding:0 1rem 2rem}
 .filter label{font-weight:600}
 select{font:inherit;padding:.4rem .6rem;border:1px solid var(--line);border-radius:6px;background:#fff;min-width:12rem}
 select:focus-visible{outline:3px solid var(--amber);outline-offset:1px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.75rem;margin-bottom:1rem}
-.stats article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;border-left:5px solid var(--teal)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;margin-bottom:1rem}
+.stats article{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;border-left:5px solid var(--teal)}
 .stats article:nth-child(2){border-left-color:var(--amber)}
 .stats article:nth-child(3){border-left-color:var(--brown)}
 .stats article:nth-child(4){border-left-color:var(--roast)}
 .stats span{display:block;color:var(--muted);font-size:.9rem}
 .stats strong{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-size:1.4rem}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem}
 .card.wide{grid-column:1/-1}
 .card h2{margin:0 0 .75rem;font-size:1.05rem;font-weight:600}
-.chart{position:relative;height:300px}
+.chart{position:relative;width:100%;height:300px}
 .wide .chart{height:340px}
 footer{text-align:center;color:var(--muted);font-size:.9rem;padding:1rem 1rem 2rem}
 @media (max-width:800px){
-  .stats{grid-template-columns:1fr 1fr}
-  .grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid{grid-template-columns:minmax(0,1fr)}
   .chart,.wide .chart{height:280px}
 }
 @media (max-width:420px){
-  .stats{grid-template-columns:1fr}
+  .stats{grid-template-columns:minmax(0,1fr)}
   .filter{flex-direction:column;align-items:stretch}
 }
